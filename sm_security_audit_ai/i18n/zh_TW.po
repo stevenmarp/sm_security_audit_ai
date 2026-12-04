@@ -1,0 +1,993 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 11:14+0000\n"
+"PO-Revision-Date: 2026-12-04 11:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>AI Recommendation</strong>"
+msgstr "<strong>AI推薦</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Addons:</strong>"
+msgstr "<strong>插件：</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Coverage:</strong>"
+msgstr "<strong>涵蓋範圍：</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Scanned:</strong>"
+msgstr "<strong> 已掃描：</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "AI Advice"
+msgstr "人工智慧建議"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_provider
+msgid "AI Provider"
+msgstr "AI 供應商"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_provider
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_provider
+msgid "AI Provider / Model"
+msgstr "人工智慧提供者/模型"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_recommendation
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "AI Recommendation"
+msgstr "AI 建議"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_at
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_at
+msgid "AI Requested At"
+msgstr "AI 請求於"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_by
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_by
+msgid "AI Requested By"
+msgstr "AI 請求者"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_summary
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "AI Scan Summary"
+msgstr "AI掃描總結"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"AI advice is optional and may be inaccurate. Review the outgoing request "
+"before external processing. No source snippets are sent for a scan summary."
+msgstr "人工智慧建議是可選的，並且可能不準確。在外部處理之前檢查傳出請求。不會發送任何原始程式碼片段以獲取掃描摘要。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider could not be reached or returned an invalid response. No "
+"recommendation was saved."
+msgstr "無法聯絡 AI 提供者或傳回無效回應。未保存任何建議。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider rejected the request (HTTP %s). Check the key, model, quota and "
+"provider permissions."
+msgstr "AI 提供者拒絕了請求 (HTTP %s)。檢查金鑰、型號、配額和提供者權限。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider returned no recommendation. Review provider safety settings and "
+"request content."
+msgstr "人工智慧提供者沒有返回任何建議。檢查提供者的安全設定和請求內容。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI settings changed. Cancel and open a new request to review the "
+"destination."
+msgstr "AI設定已更改。取消並開啟新的請求以查看目的地。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_endpoint
+msgid "API Base URL"
+msgstr "API 基礎 URL"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_compatible_key
+msgid "API Key"
+msgstr "API 金鑰"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_compatible_model
+msgid "API Model"
+msgstr "API模型"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__active
+msgid "Active"
+msgstr "啟用"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__module_name
+msgid "Addon"
+msgstr "添加在"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_getattr
+msgid ""
+"Allowlist readable attribute names. Block private and privileged attributes."
+msgstr "將可讀屬性名稱列入白名單。阻止私有和特權屬性。"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_setattr
+msgid "Allowlist writable attribute names and enforce record permissions."
+msgstr "將可寫屬性名稱列入白名單並強制執行記錄權限。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_list
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Ask AI"
+msgstr "詢問 AI"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Ask AI: Scan Summary"
+msgstr "問 AI：掃描摘要"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_eval
+msgid ""
+"Avoid executing untrusted expressions. Parse structured data or use an "
+"explicit allowlist."
+msgstr "避免執行不受信任的表達式。解析結構化資料或使用顯式白名單。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Cancel"
+msgstr "取消"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__check_id
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Check"
+msgstr "檢查"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Check Results"
+msgstr "檢查結果"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__check_ids
+msgid "Checks"
+msgstr "檢查"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__code
+msgid "Code"
+msgstr "程式碼"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Completed"
+msgstr "已完成"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__complete
+msgid "Completed Within Limits"
+msgstr "在限制內完成"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_res_config_settings
+msgid "Config Settings"
+msgstr "配置設定"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_configuration
+msgid "Configuration"
+msgstr "設置"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Configure the selected provider API key in Security Audit settings."
+msgstr "在安全審核設定中設定選定的提供者 API 金鑰。"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_missing_rule
+msgid ""
+"Confirm whether records require company or ownership isolation. Missing "
+"rules may be intentional."
+msgstr "確認記錄是否需要公司或所有權隔離。缺少規則可能是故意的。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__coverage
+msgid "Coverage"
+msgstr "保固範圍"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Create a new scan to change addons or checks after scanning."
+msgstr "掃描後如需變更附加模組或檢查項目，請建立新掃描。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__create_uid
+msgid "Created by"
+msgstr "建立人員"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__create_date
+msgid "Created on"
+msgstr "建立於"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__module_ids
+msgid "Custom Addons"
+msgstr "自訂插件"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Detected Issues"
+msgstr "檢測到的問題"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__direct_sql
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_direct_sql
+msgid "Direct SQL Bypass"
+msgstr "直接SQL繞過"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__display_name
+msgid "Display Name"
+msgstr "顯示名稱"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__done
+msgid "Done"
+msgstr "完成"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__draft
+msgid "Draft"
+msgstr "草稿"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Each check code must be unique."
+msgstr "每個校驗碼必須是唯一的。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_ai_enabled
+msgid "Enable AI Advice"
+msgstr "啟用人工智慧建議"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enable AI advice in Security Audit settings first."
+msgstr "首先在安全審核設定中啟用 AI 建議。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enter a valid API model identifier."
+msgstr "輸入有效的 API 模型識別碼。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enter a valid Gemini model name."
+msgstr "輸入有效的 Gemini 型號名稱。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Export CSV"
+msgstr "匯出 CSV"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Export PDF"
+msgstr "匯出 PDF"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__false_positive
+msgid "False Positive"
+msgstr "誤報"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "Finding"
+msgstr "查核發現"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_issues
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__issue_ids
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_findings
+msgid "Findings"
+msgstr "發現"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Findings Summary"
+msgstr "調查結果摘要"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"GEMINI_API_KEY environment variable takes precedence over the settings key."
+msgstr "GEMINI_API_KEY 環境變數優先於設定鍵。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_api_key
+msgid "Gemini API Key"
+msgstr "雙子座 API 金鑰"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_model
+msgid "Gemini Model"
+msgstr "雙子座模型"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__res_config_settings__sm_audit_provider__gemini
+msgid "Google Gemini"
+msgstr "Google雙子座"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__guidance
+msgid "Guidance"
+msgstr "指導"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__high_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__high
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__high
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "High"
+msgstr "高"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "High Risk"
+msgstr "高風險"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__consent
+msgid "I approve sending this request to the displayed AI provider"
+msgstr "我同意將此請求發送給顯示的 AI 提供商"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__incomplete
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Incomplete"
+msgstr "不完整"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__issue_id
+msgid "Issue"
+msgstr "問題"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__prompt_template
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__prompt_template
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "LLM Recommendation Template"
+msgstr "LLM推薦模板"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__write_uid
+msgid "Last Updated by"
+msgstr "最後更新者"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__write_date
+msgid "Last Updated on"
+msgstr "最後更新於"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__line_number
+msgid "Line Number"
+msgstr "行號"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__low_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__low
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__low
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Low"
+msgstr "低"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__medium_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__medium
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__medium
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Medium"
+msgstr "中"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__missing_acl
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_missing_acl
+msgid "Missing ACLs"
+msgstr "缺少 ACL"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__missing_rule
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_missing_rule
+msgid "Missing Record Rules"
+msgstr "缺失記錄規則"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__model_name
+msgid "Model"
+msgstr "模型"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_ir_module_module
+msgid "Module"
+msgstr "模組"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__name
+msgid "Name"
+msgstr "名稱"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "New Security Scan"
+msgstr "新的安全掃描"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "No skipped files reported."
+msgstr "沒有報告跳過的文件。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__pending
+msgid "Not Scanned"
+msgstr "尚未掃描"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__orm_bypass
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_orm_bypass
+msgid "ORM Bypass (Raw SQL)"
+msgstr "ORM 繞過（原始 SQL）"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Offline checks require no key. AI requests are sent only after you review "
+"and approve the outgoing text."
+msgstr "離線檢查不需要密鑰。僅在您審核並批准傳出文字後才會發送 AI 請求。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Only Settings administrators may use Security Audit AI."
+msgstr "只有設定管理員可以使用安全審核 AI。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"Only installed custom addons outside Odoo core and Enterprise source can be "
+"scanned."
+msgstr "只能掃描 Odoo 核心和企業來源以外安裝的自訂外掛程式。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__open
+msgid "Open"
+msgstr "開啟"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Open Findings"
+msgstr "開放調查結果"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Open Security Scans"
+msgstr "開啟安全掃描"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__res_config_settings__sm_audit_provider__openai
+msgid "OpenAI-compatible"
+msgstr "相容 OpenAI"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Optional AI Advice"
+msgstr "可選的人工智慧建議"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__payload
+msgid "Outgoing Request"
+msgstr "傳出請求"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__open_rule
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_open_rule
+msgid "Overly Permissive Record Rule"
+msgstr "過於寬鬆的記錄規則"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_sql_injection
+msgid ""
+"Pass values separately as bound parameters. Use trusted SQL identifiers for "
+"dynamic identifiers."
+msgstr "將值作為綁定參數單獨傳遞。使用受信任的 SQL 標識符作為動態標識符。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_check_form
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid ""
+"Placeholders: {version} {check} {severity} {module} {model} {file} {line} "
+"{snippet}"
+msgstr ""
+"佔位： {version} {check} {severity} {module} {model} {file} {line} {snippet}"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__provider_details
+msgid "Provider / Model / Destination"
+msgstr "提供者/型號/目的地"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__public_method
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_public_method
+msgid "Public Method Exposure"
+msgstr "公共方法暴露"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__file_path
+msgid "Relative File Path"
+msgstr "相對檔案路徑"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__resolved
+msgid "Resolved"
+msgstr "已解決"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__check_summary
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Results per Check"
+msgstr "每次檢查的結果"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_ai_wizard
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Review AI Request"
+msgstr "審核 AI 請求"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__guidance
+msgid "Review Guidance"
+msgstr "審核指導"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__review_notes
+msgid "Review Notes"
+msgstr "複習筆記"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_public_method
+msgid ""
+"Review RPC entry points for authorization, record access and untrusted "
+"arguments. Never add sudo() as a generic fix."
+msgstr "檢查 RPC 入口點的授權、記錄存取和不受信任的參數。切勿加入 sudo() 作為通用修復。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__review_state
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Review Status"
+msgstr "審核狀態"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_missing_acl
+msgid ""
+"Review access permissions for concrete models. Transient models also need "
+"appropriate permissions."
+msgstr "檢查具體模型的存取權限。瞬態模型也需要適當的權限。"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_sanitize
+msgid ""
+"Review disabled HTML sanitization and Markup built from dynamic content."
+msgstr "查看禁用的 HTML 清理和從動態內容建立的標記。"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_orm_bypass
+msgid ""
+"Review raw SQL for access controls and record rules. Parameterization alone "
+"does not enforce ORM permissions."
+msgstr "檢視原始 SQL 的存取控制和記錄規則。單獨的參數化並不能強制執行 ORM 權限。"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_direct_sql
+msgid ""
+"Review raw SQL writes for access checks, cache invalidation and business "
+"invariants."
+msgstr "檢查原始 SQL 寫入的存取檢查、快取失效和業務不變量。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Review the outgoing request and approve external processing first."
+msgstr "首先審核傳出請求並批准外部處理。"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_xss
+msgid ""
+"Review unescaped QWeb output and untrusted markup. Use escaped output "
+"appropriate to the installed Odoo version."
+msgstr "檢查未轉義的 QWeb 輸出和不受信任的標記。使用適合已安裝的 Odoo 版本的轉義輸出。"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_open_rule
+msgid "Review unrestricted access domains and their intended user groups."
+msgstr "查看不受限制的存取網域及其目標使用者群組。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__reviewed
+msgid "Reviewed"
+msgstr "已審核"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Run Scan"
+msgstr "執行掃描"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Run the scan before exporting results."
+msgstr "在匯出結果之前執行掃描。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Run the scan before requesting an AI summary."
+msgstr "在請求 AI 摘要之前執行掃描。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"Run the selected checks? Previous findings and AI advice for this scan will "
+"be replaced."
+msgstr "運行選定的檢查？先前的掃描結果和人工智慧建議將被取代。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__running
+msgid "Running"
+msgstr "進行中"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__sql_injection
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_sql_injection
+msgid "SQL Injection"
+msgstr "SQL注入"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__sanitize
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_sanitize
+msgid "Sanitization Misuse"
+msgstr "消毒誤用"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__scan_id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__scan_id
+msgid "Scan"
+msgstr "掃描"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Scan installed custom addons and review findings before requesting AI "
+"advice."
+msgstr "在請求人工智慧建議之前，掃描已安裝的自訂外掛程式並查看結果。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__scanned_at
+msgid "Scanned At"
+msgstr "掃描於"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__scanned_by
+msgid "Scanned By"
+msgstr "掃描者"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__byte_count
+msgid "Scanned Bytes"
+msgstr "掃描位元組數"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__file_count
+msgid "Scanned Files"
+msgstr "掃描的文件"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_root
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Security Audit"
+msgstr "安全審計"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_check
+msgid "Security Audit Check"
+msgstr "安全審計檢查"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_issue
+msgid "Security Audit Finding"
+msgstr "安全審計結果"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.report,name:sm_security_audit_ai.action_audit_pdf
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Security Audit Report"
+msgstr "安全審計報告"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_scan
+msgid "Security Audit Scan"
+msgstr "安全審計掃描"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_settings
+msgid "Security Audit Settings"
+msgstr "安全審核設定"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_checks
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_checks
+msgid "Security Checks"
+msgstr "安全檢查"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_scans
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_scans
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Security Scans"
+msgstr "安全掃描"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select a supported AI provider."
+msgstr "選擇受支援的 AI 提供者。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select at least one active check."
+msgstr "至少選擇一項有效檢查。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select between 1 and 20 installed custom addons."
+msgstr "選擇 1 到 20 個已安裝的自訂插件。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Send AI Request"
+msgstr "發送 AI 請求"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid ""
+"Sending shares the text below with the configured AI provider. Source may "
+"contain confidential business logic. Automatic redaction is best effort: "
+"inspect every request. Only send code you are allowed to share. Advice never"
+" changes source automatically."
+msgstr ""
+"發送時與配置的 AI "
+"提供者共用以下文字。來源可能包含機密的業務邏輯。自動編輯是盡最大努力：檢查每個請求。僅發送您有權共享的代碼。建議永遠不會自動更改來源。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__sequence
+msgid "Sequence"
+msgstr "序列號"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_settings
+msgid "Settings"
+msgstr "設定"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Settings keys are stored in the database. Protect database backups. Review "
+"the provider destination and outgoing text before each request."
+msgstr "設定密鑰儲存在資料庫中。保護資料庫備份。在每次請求之前查看提供者目的地和傳出文字。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__severity
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__severity
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Severity"
+msgstr "嚴重性"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__warnings
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Skipped Files / Scan Limits"
+msgstr "跳過的檔案/掃描限制"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__sm_audit_custom
+msgid "Sm Audit Custom"
+msgstr "Sm審計定制"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__snippet
+msgid "Source Snippet"
+msgstr "原始碼片段"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"Static findings are review points, not proof of exploitation. This scanner "
+"does not execute source or apply fixes. Zero findings does not certify "
+"security."
+msgstr "靜態發現是審查點，而不是利用的證據。此掃描程式不執行原始程式碼或應用程式修復程式。零發現並不能證明安全性。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid ""
+"Static findings require human review. This report does not certify security "
+"or replace vendor patches."
+msgstr "靜態發現需要人工審查。此報告不證明安全性或更換供應商補丁。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__state
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Status"
+msgstr "狀態"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request exceeds 16000 characters."
+msgstr "AI 請求超過 16000 個字元。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request exceeds 16000 characters. Shorten the template."
+msgstr "AI 請求超過 16000 個字元。縮短模板。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request must target one finding or one scan."
+msgstr "AI 請求必須針對一項發現或一項掃描。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "This scan is in use. Wait for the current operation to finish."
+msgstr "該掃描正在使用中。等待目前操作完成。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Total"
+msgstr "總計"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__total_count
+msgid "Total Findings"
+msgstr "總調查結果"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__eval
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_eval
+msgid "Unsafe Eval Usage"
+msgstr "不安全的評估用法"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__getattr
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_getattr
+msgid "Unsafe Get Attribute Access"
+msgstr "不安全的獲取屬性訪問"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__setattr
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_setattr
+msgid "Unsafe Set Attribute Access"
+msgstr "不安全的設定屬性訪問"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Use a boolean equality filter for custom addons."
+msgstr "對自訂外掛程式使用布林相等過濾器。"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"Use an HTTPS API base URL without credentials, query or fragment. HTTP is "
+"allowed only for a local loopback server."
+msgstr "使用不含憑證、查詢或片段的 HTTPS API 基本 URL。僅允許本機環回伺服器使用 HTTP。"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Use an OpenAI-compatible Chat Completions endpoint such as a local 9router "
+"server. SM_SECURITY_AUDIT_API_KEY environment variable takes precedence."
+msgstr ""
+"使用與 OpenAI 相容的聊天完成端點，例如本機 9router 伺服器。 SM_SECURITY_AUDIT_API_KEY 環境變數優先。"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__xss
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_xss
+msgid "XSS Risk"
+msgstr "XSS 風險"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "| <strong>Files:</strong>"
+msgstr "| <strong>檔：</strong>"

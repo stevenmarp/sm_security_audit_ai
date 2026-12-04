@@ -1,0 +1,96 @@
+<odoo>
+    <record id="view_audit_scan_list" model="ir.ui.view">
+        <field name="name">sm.security.audit.scan.list</field><field name="model">sm.security.audit.scan</field>
+        <field name="arch" type="xml">
+            <list decoration-warning="coverage == 'incomplete'">
+                <field name="name"/><field name="module_ids" widget="many2many_tags"/><field name="scanned_at"/>
+                <field name="total_count"/><field name="high_count"/><field name="medium_count"/><field name="low_count"/>
+                <field name="coverage"/><field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_audit_scan_form" model="ir.ui.view">
+        <field name="name">sm.security.audit.scan.form</field><field name="model">sm.security.audit.scan</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_run" type="object" string="Run Scan" class="btn-primary" invisible="state == 'running'" confirm="Run the selected checks? Previous findings and AI advice for this scan will be replaced."/>
+                    <button name="action_pdf" type="object" string="Export PDF" invisible="state != 'done'"/>
+                    <button name="action_csv" type="object" string="Export CSV" invisible="state != 'done'"/>
+                    <button name="action_ai_summary" type="object" string="Ask AI: Scan Summary" invisible="state != 'done'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-info" role="alert">Static findings are review points, not proof of exploitation. This scanner does not execute source or apply fixes. Zero findings does not certify security.</div>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group><field name="module_ids" widget="many2many_tags" options="{'no_create': True}" readonly="state != 'draft'"/><field name="check_ids" widget="many2many_tags" options="{'no_create': True}" readonly="state != 'draft'"/></group>
+                        <group><field name="scanned_at"/><field name="scanned_by"/><field name="file_count"/><field name="byte_count"/><field name="coverage"/></group>
+                    </group>
+                    <group string="Findings Summary" col="4"><field name="total_count"/><field name="high_count"/><field name="medium_count"/><field name="low_count"/></group>
+                    <notebook>
+                        <page string="Detected Issues">
+                            <field name="issue_ids">
+                                <list create="0" delete="0" decoration-danger="severity == 'high'" decoration-warning="severity == 'medium'">
+                                    <field name="name"/><field name="severity" widget="badge"/><field name="module_name"/><field name="model_name" optional="hide"/><field name="file_path"/><field name="line_number"/><field name="review_state" widget="badge"/>
+                                    <button name="action_ask_ai" type="object" string="Ask AI"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Check Results"><field name="check_summary"/><field name="warnings" placeholder="No skipped files reported."/></page>
+                        <page string="AI Scan Summary"><div class="alert alert-info" role="alert">AI advice is optional and may be inaccurate. Review the outgoing request before external processing. No source snippets are sent for a scan summary.</div><field name="ai_summary"/><group><field name="ai_at"/><field name="ai_by"/><field name="ai_provider"/></group></page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="view_audit_scan_search" model="ir.ui.view">
+        <field name="name">sm.security.audit.scan.search</field><field name="model">sm.security.audit.scan</field>
+        <field name="arch" type="xml"><search><field name="name"/><field name="module_ids"/><filter name="done" string="Completed" domain="[('state','=','done')]"/><filter name="incomplete" string="Incomplete" domain="[('coverage','=','incomplete')]"/><group><filter name="status" string="Status" context="{'group_by':'state'}"/></group></search></field>
+    </record>
+    <record id="view_audit_issue_list" model="ir.ui.view">
+        <field name="name">sm.security.audit.issue.list</field><field name="model">sm.security.audit.issue</field>
+        <field name="arch" type="xml"><list create="0" decoration-danger="severity == 'high'" decoration-warning="severity == 'medium'"><field name="scan_id"/><field name="name"/><field name="severity" widget="badge"/><field name="module_name"/><field name="file_path"/><field name="line_number"/><field name="review_state"/><button name="action_ask_ai" type="object" string="Ask AI"/></list></field>
+    </record>
+    <record id="view_audit_issue_form" model="ir.ui.view">
+        <field name="name">sm.security.audit.issue.form</field><field name="model">sm.security.audit.issue</field>
+        <field name="arch" type="xml">
+            <form create="0">
+                <header><button name="action_ask_ai" type="object" string="Ask AI" class="btn-primary"/><field name="review_state" widget="statusbar" options="{'clickable': True}"/></header>
+                <sheet><div class="oe_title"><h1><field name="name"/></h1></div><group><group><field name="scan_id"/><field name="severity"/><field name="module_name"/><field name="model_name"/></group><group><field name="file_path"/><field name="line_number"/><field name="check_id"/></group></group>
+                    <notebook>
+                        <page string="Finding"><label for="snippet"/><field name="snippet"/><label for="guidance"/><field name="guidance"/><label for="review_notes"/><field name="review_notes"/></page>
+                        <page string="AI Recommendation"><field name="ai_recommendation"/><group><field name="ai_at"/><field name="ai_by"/><field name="ai_provider"/></group></page>
+                        <page string="LLM Recommendation Template"><p>Placeholders: {version} {check} {severity} {module} {model} {file} {line} {snippet}</p><field name="prompt_template"/></page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="view_audit_issue_search" model="ir.ui.view">
+        <field name="name">sm.security.audit.issue.search</field><field name="model">sm.security.audit.issue</field>
+        <field name="arch" type="xml"><search><field name="name"/><field name="scan_id"/><field name="module_name"/><field name="file_path"/><filter name="open" string="Open Findings" domain="[('review_state','=','open')]"/><filter name="high" string="High Risk" domain="[('severity','=','high')]"/><group><filter name="check" string="Check" context="{'group_by':'check_id'}"/><filter name="severity" string="Severity" context="{'group_by':'severity'}"/><filter name="review" string="Review Status" context="{'group_by':'review_state'}"/></group></search></field>
+    </record>
+    <record id="view_audit_check_list" model="ir.ui.view">
+        <field name="name">sm.security.audit.check.list</field><field name="model">sm.security.audit.check</field>
+        <field name="arch" type="xml"><list><field name="sequence" widget="handle"/><field name="name"/><field name="code"/><field name="severity"/><field name="active"/></list></field>
+    </record>
+    <record id="view_audit_check_form" model="ir.ui.view">
+        <field name="name">sm.security.audit.check.form</field><field name="model">sm.security.audit.check</field>
+        <field name="arch" type="xml"><form><sheet><group><field name="name"/><field name="code"/><field name="active"/><field name="severity"/><field name="sequence"/></group><field name="guidance"/><p>Placeholders: {version} {check} {severity} {module} {model} {file} {line} {snippet}</p><field name="prompt_template"/></sheet></form></field>
+    </record>
+    <record id="view_audit_ai_wizard" model="ir.ui.view">
+        <field name="name">sm.security.audit.ai.wizard.form</field><field name="model">sm.security.audit.ai.wizard</field>
+        <field name="arch" type="xml"><form string="Review AI Request"><div class="alert alert-warning" role="alert">Sending shares the text below with the configured AI provider. Source may contain confidential business logic. Automatic redaction is best effort: inspect every request. Only send code you are allowed to share. Advice never changes source automatically.</div><group><field name="provider_details"/></group><label for="payload"/><field name="payload"/><div class="d-flex align-items-center gap-2 mt-3"><field name="consent" nolabel="1"/><label for="consent"/></div><footer><button name="action_send" type="object" string="Send AI Request" class="btn-primary"/><button string="Cancel" special="cancel"/></footer></form></field>
+    </record>
+    <record id="action_audit_scans" model="ir.actions.act_window"><field name="name">Security Scans</field><field name="res_model">sm.security.audit.scan</field><field name="view_mode">list,form</field></record>
+    <record id="action_audit_issues" model="ir.actions.act_window"><field name="name">Findings</field><field name="res_model">sm.security.audit.issue</field><field name="view_mode">list,form</field></record>
+    <record id="action_audit_checks" model="ir.actions.act_window"><field name="name">Security Checks</field><field name="res_model">sm.security.audit.check</field><field name="view_mode">list,form</field></record>
+    <record id="action_audit_settings" model="ir.actions.act_window"><field name="name">Security Audit Settings</field><field name="res_model">res.config.settings</field><field name="view_mode">form</field><field name="target">current</field><field name="context">{'module':'sm_security_audit_ai'}</field></record>
+    <menuitem id="menu_audit_root" name="Security Audit" sequence="75" groups="base.group_system" web_icon="sm_security_audit_ai,static/description/icon.png"/>
+    <menuitem id="menu_audit_scans" name="Security Scans" parent="menu_audit_root" action="action_audit_scans" sequence="10"/>
+    <menuitem id="menu_audit_findings" name="Findings" parent="menu_audit_root" action="action_audit_issues" sequence="20"/>
+    <menuitem id="menu_audit_configuration" name="Configuration" parent="menu_audit_root" sequence="30"/>
+    <menuitem id="menu_audit_checks" name="Security Checks" parent="menu_audit_configuration" action="action_audit_checks" sequence="10"/>
+    <menuitem id="menu_audit_settings" name="Settings" parent="menu_audit_configuration" action="action_audit_settings" sequence="20"/>
+</odoo>
