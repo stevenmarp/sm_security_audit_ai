@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_audit_scan,Security Audit scan,model_sm_security_audit_scan,base.group_system,1,1,1,1
+access_audit_issue,Security Audit issue,model_sm_security_audit_issue,base.group_system,1,1,1,1
+access_audit_check,Security Audit check,model_sm_security_audit_check,base.group_system,1,1,1,1
+access_audit_ai_wizard,Security Audit ai.wizard,model_sm_security_audit_ai_wizard,base.group_system,1,1,1,1

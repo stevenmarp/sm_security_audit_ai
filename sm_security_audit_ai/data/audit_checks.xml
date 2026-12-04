@@ -1,0 +1,86 @@
+<odoo noupdate="1">
+  <record id="check_missing_acl" model="sm.security.audit.check">
+    <field name="name">Missing ACLs</field>
+    <field name="code">missing_acl</field>
+    <field name="severity">high</field>
+    <field name="guidance">Review access permissions for concrete models. Transient models also need appropriate permissions.</field>
+    <field name="sequence">10</field>
+  </record>
+  <record id="check_missing_rule" model="sm.security.audit.check">
+    <field name="name">Missing Record Rules</field>
+    <field name="code">missing_rule</field>
+    <field name="severity">low</field>
+    <field name="guidance">Confirm whether records require company or ownership isolation. Missing rules may be intentional.</field>
+    <field name="sequence">20</field>
+  </record>
+  <record id="check_open_rule" model="sm.security.audit.check">
+    <field name="name">Overly Permissive Record Rule</field>
+    <field name="code">open_rule</field>
+    <field name="severity">medium</field>
+    <field name="guidance">Review unrestricted access domains and their intended user groups.</field>
+    <field name="sequence">30</field>
+  </record>
+  <record id="check_public_method" model="sm.security.audit.check">
+    <field name="name">Public Method Exposure</field>
+    <field name="code">public_method</field>
+    <field name="severity">medium</field>
+    <field name="guidance">Review RPC entry points for authorization, record access and untrusted arguments. Never add sudo() as a generic fix.</field>
+    <field name="sequence">40</field>
+  </record>
+  <record id="check_xss" model="sm.security.audit.check">
+    <field name="name">XSS Risk</field>
+    <field name="code">xss</field>
+    <field name="severity">high</field>
+    <field name="guidance">Review unescaped QWeb output and untrusted markup. Use escaped output appropriate to the installed Odoo version.</field>
+    <field name="sequence">50</field>
+  </record>
+  <record id="check_setattr" model="sm.security.audit.check">
+    <field name="name">Unsafe Set Attribute Access</field>
+    <field name="code">setattr</field>
+    <field name="severity">medium</field>
+    <field name="guidance">Allowlist writable attribute names and enforce record permissions.</field>
+    <field name="sequence">60</field>
+  </record>
+  <record id="check_getattr" model="sm.security.audit.check">
+    <field name="name">Unsafe Get Attribute Access</field>
+    <field name="code">getattr</field>
+    <field name="severity">medium</field>
+    <field name="guidance">Allowlist readable attribute names. Block private and privileged attributes.</field>
+    <field name="sequence">70</field>
+  </record>
+  <record id="check_eval" model="sm.security.audit.check">
+    <field name="name">Unsafe Eval Usage</field>
+    <field name="code">eval</field>
+    <field name="severity">high</field>
+    <field name="guidance">Avoid executing untrusted expressions. Parse structured data or use an explicit allowlist.</field>
+    <field name="sequence">80</field>
+  </record>
+  <record id="check_sanitize" model="sm.security.audit.check">
+    <field name="name">Sanitization Misuse</field>
+    <field name="code">sanitize</field>
+    <field name="severity">high</field>
+    <field name="guidance">Review disabled HTML sanitization and Markup built from dynamic content.</field>
+    <field name="sequence">90</field>
+  </record>
+  <record id="check_sql_injection" model="sm.security.audit.check">
+    <field name="name">SQL Injection</field>
+    <field name="code">sql_injection</field>
+    <field name="severity">high</field>
+    <field name="guidance">Pass values separately as bound parameters. Use trusted SQL identifiers for dynamic identifiers.</field>
+    <field name="sequence">100</field>
+  </record>
+  <record id="check_direct_sql" model="sm.security.audit.check">
+    <field name="name">Direct SQL Bypass</field>
+    <field name="code">direct_sql</field>
+    <field name="severity">medium</field>
+    <field name="guidance">Review raw SQL writes for access checks, cache invalidation and business invariants.</field>
+    <field name="sequence">110</field>
+  </record>
+  <record id="check_orm_bypass" model="sm.security.audit.check">
+    <field name="name">ORM Bypass (Raw SQL)</field>
+    <field name="code">orm_bypass</field>
+    <field name="severity">low</field>
+    <field name="guidance">Review raw SQL for access controls and record rules. Parameterization alone does not enforce ORM permissions.</field>
+    <field name="sequence">120</field>
+  </record>
+</odoo>

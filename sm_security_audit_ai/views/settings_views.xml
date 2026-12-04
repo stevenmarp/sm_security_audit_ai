@@ -1,0 +1,23 @@
+<odoo>
+    <record id="view_audit_settings" model="ir.ui.view">
+        <field name="name">res.config.settings.security.audit</field><field name="model">res.config.settings</field><field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="Security Audit" name="sm_security_audit_ai" groups="base.group_system">
+                    <block title="Optional AI Advice">
+                        <setting string="AI Advice" help="Offline checks require no key. AI requests are sent only after you review and approve the outgoing text.">
+                            <field name="sm_audit_ai_enabled"/>
+                            <div class="content-group" invisible="not sm_audit_ai_enabled">
+                                <label for="sm_audit_provider"/><field name="sm_audit_provider"/>
+                                <div invisible="sm_audit_provider != 'gemini'"><label for="sm_audit_api_key"/><field name="sm_audit_api_key" password="True"/><label for="sm_audit_model"/><field name="sm_audit_model"/><p>GEMINI_API_KEY environment variable takes precedence over the settings key.</p></div>
+                                <div invisible="sm_audit_provider != 'openai'"><label for="sm_audit_endpoint"/><field name="sm_audit_endpoint"/><label for="sm_audit_compatible_model"/><field name="sm_audit_compatible_model"/><label for="sm_audit_compatible_key"/><field name="sm_audit_compatible_key" password="True"/><p>Use an OpenAI-compatible Chat Completions endpoint such as a local 9router server. SM_SECURITY_AUDIT_API_KEY environment variable takes precedence.</p></div>
+                                <p>Settings keys are stored in the database. Protect database backups. Review the provider destination and outgoing text before each request.</p>
+                            </div>
+                        </setting>
+                        <setting string="Security Scans" help="Scan installed custom addons and review findings before requesting AI advice."><button name="%(action_audit_scans)d" type="action" string="Open Security Scans" class="btn-link"/></setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

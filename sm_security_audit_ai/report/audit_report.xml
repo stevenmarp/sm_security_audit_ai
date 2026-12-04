@@ -1,0 +1,28 @@
+<odoo>
+    <record id="action_audit_pdf" model="ir.actions.report">
+        <field name="name">Security Audit Report</field><field name="model">sm.security.audit.scan</field><field name="report_type">qweb-pdf</field><field name="report_name">sm_security_audit_ai.report_audit</field><field name="binding_model_id" ref="model_sm_security_audit_scan"/><field name="binding_type">report</field><field name="groups_id" eval="[(4, ref('base.group_system'))]"/>
+    </record>
+    <template id="report_audit">
+        <t t-call="web.html_container"><t t-foreach="docs" t-as="doc"><t t-call="web.external_layout">
+            <div class="page">
+                <h2>Security Audit Report</h2><h3 t-field="doc.name"/>
+                <p>Static findings require human review. This report does not certify security or replace vendor patches.</p>
+                <p><strong>Scanned:</strong> <span t-field="doc.scanned_at"/> | <span t-field="doc.scanned_by"/></p>
+                <p><strong>Addons:</strong> <span t-out="', '.join(doc.module_ids.mapped('name'))"/></p>
+                <p><strong>Coverage:</strong> <span t-field="doc.coverage"/> | <strong>Files:</strong> <span t-field="doc.file_count"/></p>
+                <table class="table table-sm"><tr><th>Total</th><th>High</th><th>Medium</th><th>Low</th></tr><tr><td><span t-field="doc.total_count"/></td><td><span t-field="doc.high_count"/></td><td><span t-field="doc.medium_count"/></td><td><span t-field="doc.low_count"/></td></tr></table>
+                <h4>Results per Check</h4><div style="white-space:pre-wrap" t-out="doc.check_summary"/>
+                <t t-if="doc.warnings"><h4>Skipped Files / Scan Limits</h4><div style="white-space:pre-wrap" t-out="doc.warnings"/></t>
+                <h4>Detected Issues</h4>
+                <t t-foreach="doc.issue_ids" t-as="issue"><div style="page-break-inside:avoid; margin-bottom:18px;">
+                    <strong t-field="issue.name"/> | <span t-field="issue.severity"/> | <span t-field="issue.review_state"/>
+                    <p><span t-field="issue.module_name"/> / <span t-field="issue.file_path"/> : <span t-field="issue.line_number"/> <span t-field="issue.model_name"/></p>
+                    <pre style="white-space:pre-wrap; overflow-wrap:break-word; font-size:10px;" t-out="issue.snippet"/>
+                    <p t-field="issue.guidance"/><div t-if="issue.review_notes" style="white-space:pre-wrap" t-out="issue.review_notes"/>
+                    <t t-if="issue.ai_recommendation"><strong>AI Recommendation</strong><div style="white-space:pre-wrap" t-out="issue.ai_recommendation"/></t>
+                </div></t>
+                <t t-if="doc.ai_summary"><h4>AI Scan Summary</h4><div style="white-space:pre-wrap" t-out="doc.ai_summary"/></t>
+            </div>
+        </t></t></t>
+    </template>
+</odoo>
