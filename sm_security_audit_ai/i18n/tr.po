@@ -1,0 +1,1082 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 11:15+0000\n"
+"PO-Revision-Date: 2026-12-04 11:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>AI Recommendation</strong>"
+msgstr "<strong>AI Öneri</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Addons:</strong>"
+msgstr "<strong>Eklentiler:</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Coverage:</strong>"
+msgstr "<strong>Kapsam:</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Scanned:</strong>"
+msgstr "<strong>Taranan:</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "AI Advice"
+msgstr "Yapay Zeka Tavsiyeleri"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_provider
+msgid "AI Provider"
+msgstr "YZ Sağlayıcı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_provider
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_provider
+msgid "AI Provider / Model"
+msgstr "Yapay Zeka Sağlayıcısı / Modeli"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_recommendation
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "AI Recommendation"
+msgstr "Yapay Zeka Önerisi"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_at
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_at
+msgid "AI Requested At"
+msgstr "AI Talep Edilme Tarihi:"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_by
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_by
+msgid "AI Requested By"
+msgstr "Yapay Zekayı Talep Eden"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_summary
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "AI Scan Summary"
+msgstr "AI Tarama Özeti"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"AI advice is optional and may be inaccurate. Review the outgoing request "
+"before external processing. No source snippets are sent for a scan summary."
+msgstr ""
+"Yapay zeka tavsiyesi isteğe bağlıdır ve hatalı olabilir. Harici işlemeden "
+"önce giden isteği inceleyin. Tarama özeti için kaynak snippet'leri "
+"gönderilmez."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider could not be reached or returned an invalid response. No "
+"recommendation was saved."
+msgstr ""
+"AI sağlayıcısına ulaşılamadı veya geçersiz bir yanıt döndürüldü. Hiçbir "
+"öneri kaydedilmedi."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider rejected the request (HTTP %s). Check the key, model, quota and "
+"provider permissions."
+msgstr ""
+"Yapay zeka sağlayıcısı isteği reddetti (HTTP %s). Anahtar, model, kota ve "
+"sağlayıcı izinlerini kontrol edin."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider returned no recommendation. Review provider safety settings and "
+"request content."
+msgstr ""
+"Yapay zeka sağlayıcısı hiçbir öneri döndürmedi. Sağlayıcı güvenliği "
+"ayarlarını inceleyin ve içerik isteyin."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI settings changed. Cancel and open a new request to review the "
+"destination."
+msgstr ""
+"Yapay zeka ayarları değiştirildi. Hedefi incelemek için iptal edin ve yeni "
+"bir istek açın."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_endpoint
+msgid "API Base URL"
+msgstr "API temel URL'si"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_compatible_key
+msgid "API Key"
+msgstr "API Anahtarı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_compatible_model
+msgid "API Model"
+msgstr "API Modeli"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__active
+msgid "Active"
+msgstr "Etkin"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__module_name
+msgid "Addon"
+msgstr "Ayriyeten"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_getattr
+msgid ""
+"Allowlist readable attribute names. Block private and privileged attributes."
+msgstr ""
+"Okunabilir özellik adlarını izin verilenler listesine ekleyin. Özel ve "
+"ayrıcalıklı özellikleri engelleyin."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_setattr
+msgid "Allowlist writable attribute names and enforce record permissions."
+msgstr ""
+"Yazılabilir özellik adlarını izin verilenler listesine ekleyin ve kayıt "
+"izinlerini zorunlu kılın."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_list
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Ask AI"
+msgstr "Yapay Zekaya Sor"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Ask AI: Scan Summary"
+msgstr "Yapay Zekaya Sor: Tarama Özeti"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_eval
+msgid ""
+"Avoid executing untrusted expressions. Parse structured data or use an "
+"explicit allowlist."
+msgstr ""
+"Güvenilmeyen ifadeleri çalıştırmaktan kaçının. Yapılandırılmış verileri "
+"ayrıştırın veya açık bir izin verilenler listesi kullanın."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Cancel"
+msgstr "İptal"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__check_id
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Check"
+msgstr "Kontrol Et"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Check Results"
+msgstr "Sonuçları Kontrol Et"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__check_ids
+msgid "Checks"
+msgstr "Kontroller"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__code
+msgid "Code"
+msgstr "Kod"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Completed"
+msgstr "Tamamlandı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__complete
+msgid "Completed Within Limits"
+msgstr "Limitler İçinde Tamamlandı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_res_config_settings
+msgid "Config Settings"
+msgstr "Yapılandırma Ayarları"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_configuration
+msgid "Configuration"
+msgstr "Ayarlar"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Configure the selected provider API key in Security Audit settings."
+msgstr ""
+"Seçilen sağlayıcı API anahtarını Güvenlik Denetimi ayarlarında yapılandırın."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_missing_rule
+msgid ""
+"Confirm whether records require company or ownership isolation. Missing "
+"rules may be intentional."
+msgstr ""
+"Kayıtların şirket veya mülkiyet izolasyonu gerektirip gerektirmediğini "
+"doğrulayın. Eksik kurallar kasıtlı olabilir."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__coverage
+msgid "Coverage"
+msgstr "Kapsam"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Create a new scan to change addons or checks after scanning."
+msgstr ""
+"Taramadan sonra eklentileri veya kontrolleri değiştirmek için yeni bir "
+"tarama oluşturun."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__create_uid
+msgid "Created by"
+msgstr "Tarafından oluşturuldu"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__create_date
+msgid "Created on"
+msgstr "Oluşturuldu"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__module_ids
+msgid "Custom Addons"
+msgstr "Özel Eklentiler"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Detected Issues"
+msgstr "Algılanan Sorunlar"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__direct_sql
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_direct_sql
+msgid "Direct SQL Bypass"
+msgstr "Doğrudan SQL Atlaması"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__done
+msgid "Done"
+msgstr "Yapıldı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__draft
+msgid "Draft"
+msgstr "Taslak"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+#: model:ir.model.constraint,message:sm_security_audit_ai.constraint_sm_security_audit_check_code_unique
+msgid "Each check code must be unique."
+msgstr "Her kontrol kodu benzersiz olmalıdır."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_ai_enabled
+msgid "Enable AI Advice"
+msgstr "Yapay Zeka Önerilerini Etkinleştir"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enable AI advice in Security Audit settings first."
+msgstr "Önce Güvenlik Denetimi ayarlarında AI tavsiyesini etkinleştirin."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enter a valid API model identifier."
+msgstr "Geçerli bir API modeli tanımlayıcısı girin."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enter a valid Gemini model name."
+msgstr "Geçerli bir Gemini model adı girin."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Export CSV"
+msgstr "CSV Dışa Aktar"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Export PDF"
+msgstr "PDF Dışa Aktar"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__false_positive
+msgid "False Positive"
+msgstr "Yanlış Pozitif"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "Finding"
+msgstr "Bulgu"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_issues
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__issue_ids
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_findings
+msgid "Findings"
+msgstr "Bulgular"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Findings Summary"
+msgstr "Bulguların Özeti"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"GEMINI_API_KEY environment variable takes precedence over the settings key."
+msgstr "GEMINI_API_KEY ortam değişkeni, ayarlar anahtarına göre önceliklidir."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_api_key
+msgid "Gemini API Key"
+msgstr "Gemini API Anahtarı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_model
+msgid "Gemini Model"
+msgstr "İkizler Modeli"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__res_config_settings__sm_audit_provider__gemini
+msgid "Google Gemini"
+msgstr "Google İkizler"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__guidance
+msgid "Guidance"
+msgstr "Rehberlik"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__high_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__high
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__high
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "High"
+msgstr "Yüksek"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "High Risk"
+msgstr "Yüksek risk"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__consent
+msgid "I approve sending this request to the displayed AI provider"
+msgstr "Bu isteğin görüntülenen AI sağlayıcısına gönderilmesini onaylıyorum"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__incomplete
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Incomplete"
+msgstr "Eksik"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__issue_id
+msgid "Issue"
+msgstr "Sayı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__prompt_template
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__prompt_template
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "LLM Recommendation Template"
+msgstr "LLM Tavsiye Şablonu"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__write_uid
+msgid "Last Updated by"
+msgstr "Son Güncelleyen"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__write_date
+msgid "Last Updated on"
+msgstr "Son Güncelleme"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__line_number
+msgid "Line Number"
+msgstr "Satır Numarası"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__low_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__low
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__low
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Low"
+msgstr "Düşük"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__medium_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__medium
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__medium
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Medium"
+msgstr "Aracı:"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__missing_acl
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_missing_acl
+msgid "Missing ACLs"
+msgstr "Eksik ACL'ler"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__missing_rule
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_missing_rule
+msgid "Missing Record Rules"
+msgstr "Eksik Kayıt Kuralları"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__model_name
+msgid "Model"
+msgstr "Modeli"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_ir_module_module
+msgid "Module"
+msgstr "Modül"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__name
+msgid "Name"
+msgstr "Adı"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "New Security Scan"
+msgstr "Yeni Güvenlik Taraması"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "No skipped files reported."
+msgstr "Atlanmış dosya bildirilmedi."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__pending
+msgid "Not Scanned"
+msgstr "Taranmadı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__orm_bypass
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_orm_bypass
+msgid "ORM Bypass (Raw SQL)"
+msgstr "ORM Atlaması (Ham SQL)"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Offline checks require no key. AI requests are sent only after you review "
+"and approve the outgoing text."
+msgstr ""
+"Çevrimdışı kontroller anahtar gerektirmez. AI istekleri yalnızca siz giden "
+"metni inceleyip onayladıktan sonra gönderilir."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Only Settings administrators may use Security Audit AI."
+msgstr ""
+"Yalnızca Ayarlar yöneticileri Güvenlik Denetimi Yapay Zekasını kullanabilir."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"Only installed custom addons outside Odoo core and Enterprise source can be "
+"scanned."
+msgstr ""
+"Yalnızca Odoo çekirdeği ve Enterprise kaynağı dışındaki yüklü özel "
+"eklentiler taranabilir."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__open
+msgid "Open"
+msgstr "Açık"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Open Findings"
+msgstr "Açık Bulgular"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Open Security Scans"
+msgstr "Güvenlik Taramalarını Aç"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__res_config_settings__sm_audit_provider__openai
+msgid "OpenAI-compatible"
+msgstr "OpenAI uyumlu"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Optional AI Advice"
+msgstr "İsteğe Bağlı Yapay Zeka Önerileri"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__payload
+msgid "Outgoing Request"
+msgstr "Giden İstek"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__open_rule
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_open_rule
+msgid "Overly Permissive Record Rule"
+msgstr "Aşırı Müsamahakâr Kayıt Kuralı"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_sql_injection
+msgid ""
+"Pass values separately as bound parameters. Use trusted SQL identifiers for "
+"dynamic identifiers."
+msgstr ""
+"Değerleri bağlı parametreler olarak ayrı ayrı iletin. Dinamik tanımlayıcılar"
+" için güvenilir SQL tanımlayıcılarını kullanın."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_check_form
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid ""
+"Placeholders: {version} {check} {severity} {module} {model} {file} {line} "
+"{snippet}"
+msgstr ""
+"Yer tutucular: {version} {check} {severity} {module} {model} {file} {line} "
+"{snippet}"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__provider_details
+msgid "Provider / Model / Destination"
+msgstr "Sağlayıcı / Model / Hedef"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__public_method
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_public_method
+msgid "Public Method Exposure"
+msgstr "Kamu Yöntemine Maruz Kalma"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__file_path
+msgid "Relative File Path"
+msgstr "Göreli Dosya Yolu"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__resolved
+msgid "Resolved"
+msgstr "Çözüldü"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__check_summary
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Results per Check"
+msgstr "Kontrol Başına Sonuçlar"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_ai_wizard
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Review AI Request"
+msgstr "AI İsteğini İnceleyin"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__guidance
+msgid "Review Guidance"
+msgstr "Kılavuzu İnceleyin"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__review_notes
+msgid "Review Notes"
+msgstr "Notları İncele"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_public_method
+msgid ""
+"Review RPC entry points for authorization, record access and untrusted "
+"arguments. Never add sudo() as a generic fix."
+msgstr ""
+"Yetkilendirme, kayıt erişimi ve güvenilmeyen bağımsız değişkenler için RPC "
+"giriş noktalarını inceleyin. Sudo() işlevini asla genel bir düzeltme olarak "
+"eklemeyin."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__review_state
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Review Status"
+msgstr "Durumu İncele"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_missing_acl
+msgid ""
+"Review access permissions for concrete models. Transient models also need "
+"appropriate permissions."
+msgstr ""
+"Somut modeller için erişim izinlerini gözden geçirin. Geçici modellerin de "
+"uygun izinlere ihtiyacı vardır."
+
+#. module: sm_security_audit_ai
+#: model:ir.module.module,summary:base.module_sm_security_audit_ai
+msgid ""
+"Review custom addon security risks with offline checks and optional Gemini "
+"advice"
+msgstr ""
+"Çevrimdışı kontroller ve isteğe bağlı Gemini tavsiyeleriyle özel eklenti "
+"güvenlik risklerini inceleyin"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_sanitize
+msgid ""
+"Review disabled HTML sanitization and Markup built from dynamic content."
+msgstr ""
+"Devre dışı bırakılan HTML temizlemeyi ve dinamik içerikten oluşturulan "
+"İşaretlemeyi inceleyin."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_orm_bypass
+msgid ""
+"Review raw SQL for access controls and record rules. Parameterization alone "
+"does not enforce ORM permissions."
+msgstr ""
+"Erişim kontrolleri ve kayıt kuralları için ham SQL'i inceleyin. "
+"Parametrelendirme tek başına ORM izinlerini zorunlu kılmaz."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_direct_sql
+msgid ""
+"Review raw SQL writes for access checks, cache invalidation and business "
+"invariants."
+msgstr ""
+"Erişim kontrolleri, önbellek geçersiz kılma ve iş değişmezleri için ham SQL "
+"yazmalarını inceleyin."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Review the outgoing request and approve external processing first."
+msgstr "Giden isteği inceleyin ve önce harici işlemeyi onaylayın."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_xss
+msgid ""
+"Review unescaped QWeb output and untrusted markup. Use escaped output "
+"appropriate to the installed Odoo version."
+msgstr ""
+"Çıkış yapılmamış QWeb çıktısını ve güvenilmeyen işaretlemeyi inceleyin. "
+"Yüklü Odoo sürümüne uygun çıkışlı çıktıyı kullanın."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_open_rule
+msgid "Review unrestricted access domains and their intended user groups."
+msgstr ""
+"Sınırsız erişim alan adlarını ve bunların amaçlanan kullanıcı gruplarını "
+"inceleyin."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__reviewed
+msgid "Reviewed"
+msgstr "İncelendi"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Run Scan"
+msgstr "Taramayı Çalıştır"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Run the scan before exporting results."
+msgstr "Sonuçları dışa aktarmadan önce taramayı çalıştırın."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Run the scan before requesting an AI summary."
+msgstr "AI özeti istemeden önce taramayı çalıştırın."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"Run the selected checks? Previous findings and AI advice for this scan will "
+"be replaced."
+msgstr ""
+"Seçilen kontroller çalıştırılsın mı? Bu taramaya ilişkin önceki bulgular ve "
+"yapay zeka tavsiyeleri değiştirilecek."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__running
+msgid "Running"
+msgstr "Devam Eden"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__sql_injection
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_sql_injection
+msgid "SQL Injection"
+msgstr "SQL Enjeksiyonu"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__sanitize
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_sanitize
+msgid "Sanitization Misuse"
+msgstr "Sterilizasyonun Kötüye Kullanımı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__scan_id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__scan_id
+msgid "Scan"
+msgstr "Tara"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Scan installed custom addons and review findings before requesting AI "
+"advice."
+msgstr ""
+"Yapay zeka tavsiyesi istemeden önce yüklü özel eklentileri tarayın ve "
+"bulguları inceleyin."
+
+#. module: sm_security_audit_ai
+#: model:ir.module.module,description:base.module_sm_security_audit_ai
+msgid ""
+"Scan installed custom addons without executing their source.\n"
+"Review Python, XML, SQL and access-control risks with file and line references.\n"
+"Configure checks and review states, export PDF or CSV and optionally request Gemini recommendations.\n"
+"Static checks require human review and do not replace security patches or a penetration test."
+msgstr ""
+"Yüklü özel eklentileri, kaynaklarını çalıştırmadan tarayın.\n"
+"Dosya ve satır referanslarıyla Python, XML, SQL ve erişim kontrolü risklerini inceleyin.\n"
+"Kontrolleri yapılandırın ve durumları inceleyin, PDF veya CSV'yi dışa aktarın ve isteğe bağlı olarak Gemini önerileri isteyin.\n"
+"Statik kontroller insan tarafından inceleme gerektirir ve güvenlik yamalarının veya sızma testinin yerini almaz."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__scanned_at
+msgid "Scanned At"
+msgstr "Taranma Tarihi"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__scanned_by
+msgid "Scanned By"
+msgstr "Tarayan"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__byte_count
+msgid "Scanned Bytes"
+msgstr "Taranan Bayt Sayısı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__file_count
+msgid "Scanned Files"
+msgstr "Taranan Dosyalar"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_root
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Security Audit"
+msgstr "Güvenlik Denetimi"
+
+#. module: sm_security_audit_ai
+#: model:ir.module.module,shortdesc:base.module_sm_security_audit_ai
+msgid "Security Audit AI"
+msgstr "Güvenlik Denetimi Yapay Zekası"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_check
+msgid "Security Audit Check"
+msgstr "Güvenlik Denetim Kontrolü"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_issue
+msgid "Security Audit Finding"
+msgstr "Güvenlik Denetimi Bulguları"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.report,name:sm_security_audit_ai.action_audit_pdf
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Security Audit Report"
+msgstr "Güvenlik Denetim Raporu"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_scan
+msgid "Security Audit Scan"
+msgstr "Güvenlik Denetim Taraması"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_settings
+msgid "Security Audit Settings"
+msgstr "Güvenlik Denetim Ayarları"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_checks
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_checks
+msgid "Security Checks"
+msgstr "Güvenlik Kontrolleri"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_scans
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_scans
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Security Scans"
+msgstr "Güvenlik Taramaları"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select a supported AI provider."
+msgstr "Desteklenen bir AI sağlayıcısını seçin."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select at least one active check."
+msgstr "En az bir etkin denetim seçin."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select between 1 and 20 installed custom addons."
+msgstr "1 ila 20 yüklü özel eklenti arasından seçim yapın."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Send AI Request"
+msgstr "Yapay Zeka İsteği Gönder"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid ""
+"Sending shares the text below with the configured AI provider. Source may "
+"contain confidential business logic. Automatic redaction is best effort: "
+"inspect every request. Only send code you are allowed to share. Advice never"
+" changes source automatically."
+msgstr ""
+"Gönderme işlemi, aşağıdaki metni yapılandırılmış AI sağlayıcıyla paylaşır. "
+"Kaynak gizli iş mantığı içerebilir. Otomatik düzeltme en iyi çabadır: her "
+"isteği inceleyin. Yalnızca paylaşmanıza izin verilen kodu gönderin. Tavsiye "
+"asla kaynağı otomatik olarak değiştirmez."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__sequence
+msgid "Sequence"
+msgstr "Sıralama"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_settings
+msgid "Settings"
+msgstr "Ayarlar"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Settings keys are stored in the database. Protect database backups. Review "
+"the provider destination and outgoing text before each request."
+msgstr ""
+"Ayar anahtarları veritabanında saklanır. Veritabanı yedeklerini koruyun. Her"
+" istekten önce sağlayıcının hedefini ve giden metni inceleyin."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__severity
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__severity
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Severity"
+msgstr "Şiddet"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__warnings
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Skipped Files / Scan Limits"
+msgstr "Atlanan Dosyalar / Tarama Sınırları"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__sm_audit_custom
+msgid "Sm Audit Custom"
+msgstr "Sm Denetim Özel"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__snippet
+msgid "Source Snippet"
+msgstr "Kaynak Parçacığı"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"Static findings are review points, not proof of exploitation. This scanner "
+"does not execute source or apply fixes. Zero findings does not certify "
+"security."
+msgstr ""
+"Statik bulgular, istismarın kanıtı değil, inceleme noktalarıdır. Bu tarayıcı"
+" kaynağı çalıştırmaz veya düzeltmeleri uygulamaz. Sıfır bulgu güvenliği "
+"onaylamaz."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid ""
+"Static findings require human review. This report does not certify security "
+"or replace vendor patches."
+msgstr ""
+"Statik bulgular insan tarafından inceleme gerektirir. Bu rapor güvenliği "
+"onaylamaz veya satıcı yamalarının yerini almaz."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__state
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Status"
+msgstr "Durumu"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request exceeds 16000 characters."
+msgstr "AI isteği 16000 karakteri aşıyor."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request exceeds 16000 characters. Shorten the template."
+msgstr "AI isteği 16000 karakteri aşıyor. Şablonu kısaltın."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request must target one finding or one scan."
+msgstr "AI isteği bir bulguyu veya bir taramayı hedeflemelidir."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "This scan is in use. Wait for the current operation to finish."
+msgstr "Bu tarama kullanımda. Mevcut işlemin bitmesini bekleyin."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Total"
+msgstr "Toplam"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__total_count
+msgid "Total Findings"
+msgstr "Toplam Bulgular"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__eval
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_eval
+msgid "Unsafe Eval Usage"
+msgstr "Güvenli Olmayan Değerlendirme Kullanımı"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__getattr
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_getattr
+msgid "Unsafe Get Attribute Access"
+msgstr "Güvenli Olmayan Özellik Erişimi Alma"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__setattr
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_setattr
+msgid "Unsafe Set Attribute Access"
+msgstr "Güvenli Olmayan Ayar Özelliği Erişimi"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Use a boolean equality filter for custom addons."
+msgstr "Özel eklentiler için bir boole eşitlik filtresi kullanın."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"Use an HTTPS API base URL without credentials, query or fragment. HTTP is "
+"allowed only for a local loopback server."
+msgstr ""
+"Kimlik bilgileri, sorgu veya parça olmadan bir HTTPS API temel URL'si "
+"kullanın. HTTP'ye yalnızca yerel geridöngü sunucusu için izin verilir."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Use an OpenAI-compatible Chat Completions endpoint such as a local 9router "
+"server. SM_SECURITY_AUDIT_API_KEY environment variable takes precedence."
+msgstr ""
+"Yerel 9router sunucusu gibi OpenAI uyumlu bir Sohbet Tamamlamaları uç "
+"noktası kullanın. SM_SECURITY_AUDIT_API_KEY ortam değişkeni önceliklidir."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__xss
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_xss
+msgid "XSS Risk"
+msgstr "XSS Riski"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "| <strong>Files:</strong>"
+msgstr "| <strong>Dosyalar:</strong>"

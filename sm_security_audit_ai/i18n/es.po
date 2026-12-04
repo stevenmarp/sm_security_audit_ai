@@ -1,0 +1,1092 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 11:15+0000\n"
+"PO-Revision-Date: 2026-12-04 11:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>AI Recommendation</strong>"
+msgstr "<strong>AI Recomendación</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Addons:</strong>"
+msgstr "<strong>AComplementos:</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Coverage:</strong>"
+msgstr "<strong>Cobertura:</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "<strong>Scanned:</strong>"
+msgstr "<strong>Escaneado:</strong>"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "AI Advice"
+msgstr "Consejos de IA"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_provider
+msgid "AI Provider"
+msgstr "Proveedor de IA"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_provider
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_provider
+msgid "AI Provider / Model"
+msgstr "Proveedor/modelo de IA"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_recommendation
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "AI Recommendation"
+msgstr "Recomendación de IA"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_at
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_at
+msgid "AI Requested At"
+msgstr "IA solicitada en"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__ai_by
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_by
+msgid "AI Requested By"
+msgstr "IA solicitada por"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__ai_summary
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "AI Scan Summary"
+msgstr "Resumen del escaneo de IA"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"AI advice is optional and may be inaccurate. Review the outgoing request "
+"before external processing. No source snippets are sent for a scan summary."
+msgstr ""
+"Los consejos de IA son opcionales y pueden ser inexactos. Revise la "
+"solicitud saliente antes del procesamiento externo. No se envían fragmentos "
+"de código fuente para un resumen del análisis."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider could not be reached or returned an invalid response. No "
+"recommendation was saved."
+msgstr ""
+"No se pudo contactar al proveedor de IA o se devolvió una respuesta no "
+"válida. No se guardó ninguna recomendación."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider rejected the request (HTTP %s). Check the key, model, quota and "
+"provider permissions."
+msgstr ""
+"El proveedor de IA rechazó la solicitud (HTTP %s). Verifique la clave, el "
+"modelo, la cuota y los permisos del proveedor."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI provider returned no recommendation. Review provider safety settings and "
+"request content."
+msgstr ""
+"El proveedor de IA no hizo ninguna recomendación. Revise la configuración de"
+" seguridad del proveedor y solicite contenido."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"AI settings changed. Cancel and open a new request to review the "
+"destination."
+msgstr ""
+"La configuración de la IA cambió. Cancelar y abrir una nueva solicitud para "
+"revisar el destino."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_endpoint
+msgid "API Base URL"
+msgstr "URL base de la API"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_compatible_key
+msgid "API Key"
+msgstr "Clave API"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_compatible_model
+msgid "API Model"
+msgstr "Modelo API"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__module_name
+msgid "Addon"
+msgstr "Añadir"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_getattr
+msgid ""
+"Allowlist readable attribute names. Block private and privileged attributes."
+msgstr ""
+"Lista de permitidos nombres de atributos legibles. Bloquea atributos "
+"privados y privilegiados."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_setattr
+msgid "Allowlist writable attribute names and enforce record permissions."
+msgstr ""
+"Incluya nombres de atributos de escritura permitidos y aplique permisos de "
+"registro."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_list
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Ask AI"
+msgstr "Preguntar a la IA"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Ask AI: Scan Summary"
+msgstr "Pregúntele a AI: resumen del escaneo"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_eval
+msgid ""
+"Avoid executing untrusted expressions. Parse structured data or use an "
+"explicit allowlist."
+msgstr ""
+"Evite ejecutar expresiones que no sean de confianza. Analice datos "
+"estructurados o utilice una lista de permitidos explícita."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__check_id
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Check"
+msgstr "Revisión"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Check Results"
+msgstr "Verificar resultados"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__check_ids
+msgid "Checks"
+msgstr "Controles"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__code
+msgid "Code"
+msgstr "Código"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Completed"
+msgstr "Completada"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__complete
+msgid "Completed Within Limits"
+msgstr "Completado dentro de los límites"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_res_config_settings
+msgid "Config Settings"
+msgstr "Opciones de configuración"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_configuration
+msgid "Configuration"
+msgstr "Configuración"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Configure the selected provider API key in Security Audit settings."
+msgstr ""
+"Configure la clave API del proveedor seleccionado en la configuración de "
+"Auditoría de seguridad."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_missing_rule
+msgid ""
+"Confirm whether records require company or ownership isolation. Missing "
+"rules may be intentional."
+msgstr ""
+"Confirme si los registros requieren aislamiento de empresa o propiedad. La "
+"falta de reglas puede ser intencional."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__coverage
+msgid "Coverage"
+msgstr "Cobertura"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Create a new scan to change addons or checks after scanning."
+msgstr ""
+"Cree un nuevo análisis para cambiar los complementos o las comprobaciones "
+"después del análisis."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__create_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__create_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__module_ids
+msgid "Custom Addons"
+msgstr "Complementos personalizados"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Detected Issues"
+msgstr "Problemas detectados"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__direct_sql
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_direct_sql
+msgid "Direct SQL Bypass"
+msgstr "Omisión directa de SQL"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__display_name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__done
+msgid "Done"
+msgstr "Hecho"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__draft
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+#: model:ir.model.constraint,message:sm_security_audit_ai.constraint_sm_security_audit_check_code_unique
+msgid "Each check code must be unique."
+msgstr "Cada código de cheque debe ser único."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_ai_enabled
+msgid "Enable AI Advice"
+msgstr "Habilitar asesoramiento de IA"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enable AI advice in Security Audit settings first."
+msgstr ""
+"Primero habilite los consejos de IA en la configuración de Auditoría de "
+"seguridad."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enter a valid API model identifier."
+msgstr "Introduzca un identificador de modelo API válido."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Enter a valid Gemini model name."
+msgstr "Ingrese un nombre de modelo Gemini válido."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Export PDF"
+msgstr "Exportar PDF"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__false_positive
+msgid "False Positive"
+msgstr "Falso positivo"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "Finding"
+msgstr "Hallazgo"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_issues
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__issue_ids
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_findings
+msgid "Findings"
+msgstr "Hallazgos"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Findings Summary"
+msgstr "Resumen de hallazgos"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"GEMINI_API_KEY environment variable takes precedence over the settings key."
+msgstr ""
+"La variable de entorno GEMINI_API_KEY tiene prioridad sobre la clave de "
+"configuración."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_api_key
+msgid "Gemini API Key"
+msgstr "Clave API de Géminis"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__sm_audit_model
+msgid "Gemini Model"
+msgstr "Modelo Géminis"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__res_config_settings__sm_audit_provider__gemini
+msgid "Google Gemini"
+msgstr "Google Géminis"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__guidance
+msgid "Guidance"
+msgstr "Guía"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__high_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__high
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__high
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "High"
+msgstr "Alta"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "High Risk"
+msgstr "Riesgo alto"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__consent
+msgid "I approve sending this request to the displayed AI provider"
+msgstr "Acepto el envío de esta solicitud al proveedor de IA que se muestra"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__incomplete
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Incomplete"
+msgstr "Incompleto"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__issue_id
+msgid "Issue"
+msgstr "Problema"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__prompt_template
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__prompt_template
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid "LLM Recommendation Template"
+msgstr "Plantilla de recomendación de LLM"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__write_uid
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__write_date
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__line_number
+msgid "Line Number"
+msgstr "Número de línea"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__low_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__low
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__low
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Low"
+msgstr "Baja"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__medium_count
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__severity__medium
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__severity__medium
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Medium"
+msgstr "Medio"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__missing_acl
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_missing_acl
+msgid "Missing ACLs"
+msgstr "ACL faltantes"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__missing_rule
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_missing_rule
+msgid "Missing Record Rules"
+msgstr "Reglas de registro faltantes"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__model_name
+msgid "Model"
+msgstr "Modelo"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_ir_module_module
+msgid "Module"
+msgstr "Módulo"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__name
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "New Security Scan"
+msgstr "Nuevo análisis de seguridad"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "No skipped files reported."
+msgstr "No se han reportado archivos omitidos."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__coverage__pending
+msgid "Not Scanned"
+msgstr "Sin analizar"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__orm_bypass
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_orm_bypass
+msgid "ORM Bypass (Raw SQL)"
+msgstr "Omisión de ORM (SQL sin formato)"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Offline checks require no key. AI requests are sent only after you review "
+"and approve the outgoing text."
+msgstr ""
+"Las comprobaciones fuera de línea no requieren clave. Las solicitudes de IA "
+"se envían solo después de que usted revisa y aprueba el texto saliente."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Only Settings administrators may use Security Audit AI."
+msgstr ""
+"Solo los administradores de configuración pueden utilizar Security Audit AI."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"Only installed custom addons outside Odoo core and Enterprise source can be "
+"scanned."
+msgstr ""
+"Solo se pueden escanear complementos personalizados instalados fuera del "
+"núcleo de Odoo y de la fuente empresarial."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__open
+msgid "Open"
+msgstr "Abrir"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Open Findings"
+msgstr "Hallazgos abiertos"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Open Security Scans"
+msgstr "Abrir análisis de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__res_config_settings__sm_audit_provider__openai
+msgid "OpenAI-compatible"
+msgstr "Compatible con OpenAI"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Optional AI Advice"
+msgstr "Asesoramiento opcional de IA"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__payload
+msgid "Outgoing Request"
+msgstr "Solicitud saliente"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__open_rule
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_open_rule
+msgid "Overly Permissive Record Rule"
+msgstr "Regla de registro demasiado permisiva"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_sql_injection
+msgid ""
+"Pass values separately as bound parameters. Use trusted SQL identifiers for "
+"dynamic identifiers."
+msgstr ""
+"Pase valores por separado como parámetros vinculados. Utilice "
+"identificadores SQL confiables para identificadores dinámicos."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_check_form
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_form
+msgid ""
+"Placeholders: {version} {check} {severity} {module} {model} {file} {line} "
+"{snippet}"
+msgstr ""
+"Marcadores de posición: {version} {check} {severity} {module} {model} {file}"
+" {line} {snippet}"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__provider_details
+msgid "Provider / Model / Destination"
+msgstr "Proveedor / Modelo / Destino"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__public_method
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_public_method
+msgid "Public Method Exposure"
+msgstr "Exposición a métodos públicos"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__file_path
+msgid "Relative File Path"
+msgstr "Ruta de archivo relativa"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__resolved
+msgid "Resolved"
+msgstr "Resuelto"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__check_summary
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Results per Check"
+msgstr "Resultados por cheque"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_ai_wizard
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Review AI Request"
+msgstr "Revisar la solicitud de IA"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__guidance
+msgid "Review Guidance"
+msgstr "Revisar la guía"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__review_notes
+msgid "Review Notes"
+msgstr "Notas de revisión"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_public_method
+msgid ""
+"Review RPC entry points for authorization, record access and untrusted "
+"arguments. Never add sudo() as a generic fix."
+msgstr ""
+"Revise los puntos de entrada de RPC para autorización, acceso a registros y "
+"argumentos que no son de confianza. Nunca agregue sudo() como solución "
+"genérica."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__review_state
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Review Status"
+msgstr "Estado de revisión"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_missing_acl
+msgid ""
+"Review access permissions for concrete models. Transient models also need "
+"appropriate permissions."
+msgstr ""
+"Revisar los permisos de acceso para modelos concretos. Los modelos "
+"transitorios también necesitan los permisos adecuados."
+
+#. module: sm_security_audit_ai
+#: model:ir.module.module,summary:base.module_sm_security_audit_ai
+msgid ""
+"Review custom addon security risks with offline checks and optional Gemini "
+"advice"
+msgstr ""
+"Revise los riesgos de seguridad de los complementos personalizados con "
+"comprobaciones fuera de línea y consejos opcionales de Gemini"
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_sanitize
+msgid ""
+"Review disabled HTML sanitization and Markup built from dynamic content."
+msgstr ""
+"Revise el saneamiento HTML deshabilitado y el marcado creado a partir de "
+"contenido dinámico."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_orm_bypass
+msgid ""
+"Review raw SQL for access controls and record rules. Parameterization alone "
+"does not enforce ORM permissions."
+msgstr ""
+"Revise SQL sin formato para controles de acceso y reglas de registro. La "
+"parametrización por sí sola no impone los permisos ORM."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_direct_sql
+msgid ""
+"Review raw SQL writes for access checks, cache invalidation and business "
+"invariants."
+msgstr ""
+"Revise las escrituras de SQL sin procesar para verificaciones de acceso, "
+"invalidación de caché e invariantes comerciales."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Review the outgoing request and approve external processing first."
+msgstr ""
+"Revise la solicitud saliente y apruebe primero el procesamiento externo."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_xss
+msgid ""
+"Review unescaped QWeb output and untrusted markup. Use escaped output "
+"appropriate to the installed Odoo version."
+msgstr ""
+"Revise la salida de QWeb sin escape y el marcado que no es de confianza. "
+"Utilice la salida de escape apropiada para la versión de Odoo instalada."
+
+#. module: sm_security_audit_ai
+#: model:sm.security.audit.check,guidance:sm_security_audit_ai.check_open_rule
+msgid "Review unrestricted access domains and their intended user groups."
+msgstr ""
+"Revise los dominios de acceso sin restricciones y sus grupos de usuarios "
+"previstos."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_issue__review_state__reviewed
+msgid "Reviewed"
+msgstr "Revisado"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid "Run Scan"
+msgstr "Ejecutar escaneo"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Run the scan before exporting results."
+msgstr "Ejecute el análisis antes de exportar los resultados."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Run the scan before requesting an AI summary."
+msgstr "Ejecute el análisis antes de solicitar un resumen de IA."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"Run the selected checks? Previous findings and AI advice for this scan will "
+"be replaced."
+msgstr ""
+"¿Ejecutar las comprobaciones seleccionadas? Se reemplazarán los hallazgos "
+"anteriores y los consejos de la IA para este escaneo."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_scan__state__running
+msgid "Running"
+msgstr "En curso"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__sql_injection
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_sql_injection
+msgid "SQL Injection"
+msgstr "Inyección SQL"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__sanitize
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_sanitize
+msgid "Sanitization Misuse"
+msgstr "Mal uso de la desinfección"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_ai_wizard__scan_id
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__scan_id
+msgid "Scan"
+msgstr "Escanear"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Scan installed custom addons and review findings before requesting AI "
+"advice."
+msgstr ""
+"Escanee complementos personalizados instalados y revise los hallazgos antes "
+"de solicitar asesoramiento de IA."
+
+#. module: sm_security_audit_ai
+#: model:ir.module.module,description:base.module_sm_security_audit_ai
+msgid ""
+"Scan installed custom addons without executing their source.\n"
+"Review Python, XML, SQL and access-control risks with file and line references.\n"
+"Configure checks and review states, export PDF or CSV and optionally request Gemini recommendations.\n"
+"Static checks require human review and do not replace security patches or a penetration test."
+msgstr ""
+"Escanee complementos personalizados instalados sin ejecutar su fuente.\n"
+"Revise Python, XML, SQL y los riesgos de control de acceso con referencias de archivos y líneas.\n"
+"Configure controles y revise estados, exporte PDF o CSV y, opcionalmente, solicite recomendaciones de Gemini.\n"
+"Las comprobaciones estáticas requieren revisión humana y no reemplazan los parches de seguridad ni una prueba de penetración."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__scanned_at
+msgid "Scanned At"
+msgstr "escaneado en"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__scanned_by
+msgid "Scanned By"
+msgstr "Escaneado por"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__byte_count
+msgid "Scanned Bytes"
+msgstr "Bytes escaneados"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__file_count
+msgid "Scanned Files"
+msgstr "Archivos escaneados"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_root
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Security Audit"
+msgstr "Auditoría de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.module.module,shortdesc:base.module_sm_security_audit_ai
+msgid "Security Audit AI"
+msgstr "IA de auditoría de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_check
+msgid "Security Audit Check"
+msgstr "Verificación de auditoría de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_issue
+msgid "Security Audit Finding"
+msgstr "Hallazgo de la auditoría de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.report,name:sm_security_audit_ai.action_audit_pdf
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Security Audit Report"
+msgstr "Informe de auditoría de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.model,name:sm_security_audit_ai.model_sm_security_audit_scan
+msgid "Security Audit Scan"
+msgstr "Escaneo de auditoría de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_settings
+msgid "Security Audit Settings"
+msgstr "Configuración de auditoría de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_checks
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_checks
+msgid "Security Checks"
+msgstr "Controles de seguridad"
+
+#. module: sm_security_audit_ai
+#: model:ir.actions.act_window,name:sm_security_audit_ai.action_audit_scans
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_scans
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid "Security Scans"
+msgstr "Escaneos de seguridad"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select a supported AI provider."
+msgstr "Seleccione un proveedor de IA compatible."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select at least one active check."
+msgstr "Seleccione al menos un cheque activo."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Select between 1 and 20 installed custom addons."
+msgstr "Seleccione entre 1 y 20 complementos personalizados instalados."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid "Send AI Request"
+msgstr "Enviar solicitud de IA"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_ai_wizard
+msgid ""
+"Sending shares the text below with the configured AI provider. Source may "
+"contain confidential business logic. Automatic redaction is best effort: "
+"inspect every request. Only send code you are allowed to share. Advice never"
+" changes source automatically."
+msgstr ""
+"El envío comparte el texto siguiente con el proveedor de IA configurado. La "
+"fuente puede contener lógica empresarial confidencial. La redacción "
+"automática es el mejor esfuerzo: inspecciona cada solicitud. Envíe "
+"únicamente el código que pueda compartir. Los consejos nunca cambian de "
+"fuente automáticamente."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: sm_security_audit_ai
+#: model:ir.ui.menu,name:sm_security_audit_ai.menu_audit_settings
+msgid "Settings"
+msgstr "Ajustes"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Settings keys are stored in the database. Protect database backups. Review "
+"the provider destination and outgoing text before each request."
+msgstr ""
+"Las claves de configuración se almacenan en la base de datos. Proteger las "
+"copias de seguridad de la base de datos. Revise el destino del proveedor y "
+"el texto saliente antes de cada solicitud."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_check__severity
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__severity
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_issue_search
+msgid "Severity"
+msgstr "Gravedad"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__warnings
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Skipped Files / Scan Limits"
+msgstr "Archivos omitidos/límites de escaneo"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_ir_module_module__sm_audit_custom
+msgid "Sm Audit Custom"
+msgstr "Auditoría SM personalizada"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_issue__snippet
+msgid "Source Snippet"
+msgstr "Fragmento de fuente"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_form
+msgid ""
+"Static findings are review points, not proof of exploitation. This scanner "
+"does not execute source or apply fixes. Zero findings does not certify "
+"security."
+msgstr ""
+"Los hallazgos estáticos son puntos de revisión, no pruebas de explotación. "
+"Este escáner no ejecuta el código fuente ni aplica correcciones. Los "
+"resultados cero no certifican la seguridad."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid ""
+"Static findings require human review. This report does not certify security "
+"or replace vendor patches."
+msgstr ""
+"Los hallazgos estáticos requieren revisión humana. Este informe no certifica"
+" la seguridad ni reemplaza los parches de los proveedores."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__state
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_scan_search
+msgid "Status"
+msgstr "Estado"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request exceeds 16000 characters."
+msgstr "La solicitud de IA supera los 16.000 caracteres."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request exceeds 16000 characters. Shorten the template."
+msgstr "La solicitud de IA supera los 16.000 caracteres. Acorta la plantilla."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "The AI request must target one finding or one scan."
+msgstr "La solicitud de IA debe apuntar a un hallazgo o un escaneo."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "This scan is in use. Wait for the current operation to finish."
+msgstr "Este escaneo está en uso. Espere a que finalice la operación actual."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "Total"
+msgstr "totales"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields,field_description:sm_security_audit_ai.field_sm_security_audit_scan__total_count
+msgid "Total Findings"
+msgstr "Hallazgos totales"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__eval
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_eval
+msgid "Unsafe Eval Usage"
+msgstr "Uso de evaluación inseguro"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__getattr
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_getattr
+msgid "Unsafe Get Attribute Access"
+msgstr "Obtener acceso a atributos inseguro"
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__setattr
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_setattr
+msgid "Unsafe Set Attribute Access"
+msgstr "Acceso a atributos de conjuntos inseguros"
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid "Use a boolean equality filter for custom addons."
+msgstr ""
+"Utilice un filtro de igualdad booleana para complementos personalizados."
+
+#. module: sm_security_audit_ai
+#. odoo-python
+#: code:addons/sm_security_audit_ai/models/audit.py:0
+msgid ""
+"Use an HTTPS API base URL without credentials, query or fragment. HTTP is "
+"allowed only for a local loopback server."
+msgstr ""
+"Utilice una URL base de API HTTPS sin credenciales, consultas ni fragmentos."
+" HTTP sólo se permite para un servidor de bucle invertido local."
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.view_audit_settings
+msgid ""
+"Use an OpenAI-compatible Chat Completions endpoint such as a local 9router "
+"server. SM_SECURITY_AUDIT_API_KEY environment variable takes precedence."
+msgstr ""
+"Utilice un punto final de finalización de chat compatible con OpenAI, como "
+"un servidor 9router local. La variable de entorno SM_SECURITY_AUDIT_API_KEY "
+"tiene prioridad."
+
+#. module: sm_security_audit_ai
+#: model:ir.model.fields.selection,name:sm_security_audit_ai.selection__sm_security_audit_check__code__xss
+#: model:sm.security.audit.check,name:sm_security_audit_ai.check_xss
+msgid "XSS Risk"
+msgstr "Riesgo XSS"
+
+#. module: sm_security_audit_ai
+#: model_terms:ir.ui.view,arch_db:sm_security_audit_ai.report_audit
+msgid "| <strong>Files:</strong>"
+msgstr "| <strong>Archivos:</strong>"

@@ -1,0 +1,131 @@
+<div class="container" style="font-family:Arial, Helvetica, sans-serif; color:#1f2937;"><section class="row flex-column p-4 bg-light shadow" style="margin-bottom:40px; border-radius:20px;"><div class="row flex-column mb-4 text-center"><h3 style="color:#0E2D59; font-size:28px; font-family:system-ui; font-weight:700;">Security Audit AI</h3><div class="col-lg-9 col-11 mx-auto mt-3" style="font-size:16px; color:#555;">Find security review points in your custom Odoo addons. Scan offline, inspect source locations, track decisions and optionally ask an AI provider for remediation advice.</div></div></section><section class="row mb-4 p-4 bg-white shadow" style="border-radius:20px;"><div class="col-12 text-center"><div style="width:fit-content; margin:0 auto 10px; padding:3px 12px; color:#875a7b; border:2px solid #875a7b; border-radius:20px; font-size:12px; font-weight:700;">Overview</div><h2 class="font-weight-bold mb-3" style="font-size:28px; color:#0E2D59;">Review risky patterns before they become production problems</h2><p style="font-size:16px; line-height:1.8; color:#555; margin:0 auto; max-width:900px;">Give administrators a repeatable source review workflow with twelve static checks, severity totals and shareable findings. Scanning stays local. AI requests are manual and always show their destination and outgoing text.</p></div></section><section class="row mb-4 p-4 bg-light shadow" style="border-radius:20px;"><div class="col-12 text-center mb-2"><div style="width:fit-content; margin:0 auto 10px; padding:3px 12px; color:#875a7b; border:2px solid #875a7b; border-radius:20px; font-size:12px; font-weight:700;">Key Features</div><h2 class="font-weight-bold mb-3" style="font-size:28px; color:#0E2D59;">What you get</h2></div><div class="row no-gutters justify-content-center px-2"><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Offline Static Checks</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Review custom-addon Python, XML/QWeb, SQL and access files without executing their source. No AI key is required for scanning.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Twelve Review Categories</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Review missing ACLs and record rules, unrestricted domains, public methods, XSS, dynamic getattr/setattr, eval, sanitization, SQL interpolation and ORM bypass.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Source-level Findings</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Each finding includes addon, model when known, relative file path, line number, redacted snippet, severity and review guidance.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Review Workflow</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Mark findings Open, Reviewed, False Positive or Resolved and keep notes. Adjust selected checks, severities, guidance and recommendation templates.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Optional AI Advice</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Ask Google Gemini or an OpenAI-compatible Chat Completions provider, including a local 9router endpoint, for advice on one finding or a scan summary.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Review Before Sending</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Inspect the exact outgoing text, provider, model and destination. Each request needs explicit consent. A changed destination requires a new review.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">PDF and CSV</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Download a printable scan report and a CSV finding list. PDF includes source snippets, review guidance and saved AI advice. CSV cells neutralize formula prefixes.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Bounded Scans</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Scan up to 20 installed custom addons with 2500 source files, 20 MB total, 500 KB per file and 2000 findings per run. Skipped files and parse failures mark coverage incomplete.</p></div></div><div class="col-lg-4 col-md-6 col-12 p-2"><div class="h-100 p-4 text-center bg-white shadow-sm" style="border-radius:8px;"><h4 style="color:#0E2D59; font-size:17px; font-weight:600;">Administrator Access</h4><p style="font-size:14px; line-height:1.7; color:#555; margin-bottom:0;">Only Settings administrators can access scans, snippets, checks and AI configuration. Core and official Enterprise source are excluded from addon selection.</p></div></div></div></section><section class="row mb-4 p-4 bg-white shadow" style="border-radius:20px;"><div class="col-12 text-center"><div style="width:fit-content; margin:0 auto 10px; padding:3px 12px; color:#875a7b; border:2px solid #875a7b; border-radius:20px; font-size:12px; font-weight:700;">Demo</div><h2 class="font-weight-bold mb-3" style="font-size:28px; color:#0E2D59;">From custom addon to reviewed finding</h2><video controls="controls" preload="metadata" playsinline="playsinline" style="width:100%; border-radius:12px;" poster="03_results.png"><source src="demo.mp4" type="video/mp4"/>Your browser does not support MP4 playback.</video></div></section><section class="row mb-4 p-4 bg-light shadow" style="border-radius:20px;"><div class="col-12 text-center mb-4"><div style="width:fit-content; margin:0 auto 10px; padding:3px 12px; color:#875a7b; border:2px solid #875a7b; border-radius:20px; font-size:12px; font-weight:700;">Screenshots</div><h2 class="font-weight-bold mb-3" style="font-size:28px; color:#0E2D59;">Scan, inspect and export</h2></div><div class="col-12"><details name="sm_security_audit_walkthrough" style="margin:0 0 14px; border:2px solid #d8dee9; border-radius:12px; background:#ffffff; box-shadow:0 1px 4px rgba(15,23,42,0.05);"><summary style="padding:16px 22px; cursor:pointer; font-size:18px; font-weight:700; color:#0E2D59; border-radius:10px;">Scan and review custom addons</summary><div style="padding:4px 22px 10px;">                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">1</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Security scans and navigation</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Open Security Audit → Security Scans. Keep scan history, severity totals and coverage visible in one list.
+                        </p>
+                        <img src="01_scans.png" alt="Security scans and navigation" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">2</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Select addons and checks</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Create a scan, select installed custom addons and choose the active security checks. This walkthrough uses a training addon with deliberately risky source samples that are never executed.
+                        </p>
+                        <img src="02_new_scan.png" alt="Select addons and checks" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">3</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Run the scan</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Run Scan creates review findings with severity, addon, relative file and line number. The totals summarize the risks found by the selected heuristics.
+                        </p>
+                        <img src="03_results.png" alt="Run the scan" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">4</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Check results and coverage</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Review the result count for every selected category. Skipped files, parse failures and resource limits are reported separately; incomplete coverage is never presented as a clean bill of health.
+                        </p>
+                        <img src="04_checks.png" alt="Check results and coverage" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">5</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Inspect a finding</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Open a finding to read its source location, escaped snippet and review guidance. Save review notes and select Reviewed, False Positive or Resolved after your own verification.
+                        </p>
+                        <img src="05_finding.png" alt="Inspect a finding" class="img-fluid" style="width:100%;"/>
+                    </div>
+</div></details><details name="sm_security_audit_walkthrough" style="margin:0 0 14px; border:2px solid #d8dee9; border-radius:12px; background:#ffffff; box-shadow:0 1px 4px rgba(15,23,42,0.05);"><summary style="padding:16px 22px; cursor:pointer; font-size:18px; font-weight:700; color:#0E2D59; border-radius:10px;">Configure and request optional AI advice</summary><div style="padding:4px 22px 10px;">                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">6</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Editable recommendation template</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Customize a finding’s LLM Recommendation Template with the supported placeholders. A check template is copied into new findings so existing reviews keep their context.
+                        </p>
+                        <img src="06_prompt.png" alt="Editable recommendation template" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">7</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Approve the outgoing request</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Ask AI opens the exact outgoing payload together with provider, model and destination. Redaction is best effort: inspect the source and approve sharing before sending.
+                        </p>
+                        <img src="07_ai_request.png" alt="Approve the outgoing request" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">8</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Read the saved recommendation</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            The provider response is saved as plain text with request time, Administrator and provider/model. Advice does not modify addon source and still needs technical review.
+                        </p>
+                        <img src="10_ai_advice.png" alt="Read the saved recommendation" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">9</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">AI scan summary</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Request a summary of check counts and coverage without sending source snippets. Read the saved overview and prioritize your own verification. AI output is advisory and is not proof that a vulnerability is exploitable.
+                        </p>
+                        <img src="12_ai_summary.png" alt="AI scan summary" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">10</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Find configuration actions</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            The real Configuration menu exposes Security Checks and Settings for Settings administrators.
+                        </p>
+                        <img src="13_navigation.png" alt="Find configuration actions" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">11</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Configure the twelve checks</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Activate checks and set their severity, review guidance and prompt template. This configuration tunes the built-in heuristic checks; it is not an arbitrary code execution engine.
+                        </p>
+                        <img src="08_configuration.png" alt="Configure the twelve checks" class="img-fluid" style="width:100%;"/>
+                    </div>
+                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">12</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">Set up an AI provider</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Enable optional advice and choose Google Gemini or OpenAI-compatible. Configure the masked key and model. API base URLs require HTTPS except loopback HTTP for a local gateway.
+                        </p>
+                        <img src="09_settings.png" alt="Set up an AI provider" class="img-fluid" style="width:100%;"/>
+                    </div>
+</div></details><details name="sm_security_audit_walkthrough" style="margin:0 0 14px; border:2px solid #d8dee9; border-radius:12px; background:#ffffff; box-shadow:0 1px 4px rgba(15,23,42,0.05);"><summary style="padding:16px 22px; cursor:pointer; font-size:18px; font-weight:700; color:#0E2D59; border-radius:10px;">Export the review</summary><div style="padding:4px 22px 10px;">                    <div class="col-12 mb-5">
+                        <div class="d-flex align-items-center justify-content-center mb-2">
+                            <span style="display:inline-block; min-width:32px; height:32px; line-height:28px; text-align:center; color:#875a7b; border:2px solid #875a7b; border-radius:50%; font-weight:700; margin-right:12px;">13</span>
+                            <h4 style="color:#0E2D59; font-size:20px; font-weight:600; margin:0;">PDF security audit report</h4>
+                        </div>
+                        <p style="font-size:15px; line-height:1.8; color:#555; max-width:880px; margin:0 auto 16px; text-align:center;">
+                            Export PDF prints the scan metadata, totals, per-check results, warnings and detailed findings. Saved per-finding recommendations and the AI scan summary appear when available. Export CSV downloads the finding list.
+                        </p>
+                        <img src="11_pdf.png" alt="PDF security audit report" class="img-fluid" style="width:100%;"/>
+                    </div>
+</div></details></div></section><section class="row mb-4 p-4 bg-white shadow" style="border-radius:20px;"><div class="col-12 text-center"><div style="width:fit-content; margin:0 auto 10px; padding:3px 12px; color:#875a7b; border:2px solid #875a7b; border-radius:20px; font-size:12px; font-weight:700;">Configuration</div><h2 class="font-weight-bold mb-3" style="font-size:28px; color:#0E2D59;">Setup and operation</h2><p style="font-size:16px; line-height:1.8; color:#555; margin:0 auto; max-width:900px;">Install Security Audit AI and sign in as a Settings administrator. Open Security Audit → Security Scans, select installed custom addons and Run Scan. Offline checks need no additional credentials. For AI advice configure a provider and key under Configuration → Settings; provider usage fees and availability are separate. GEMINI_API_KEY and SM_SECURITY_AUDIT_API_KEY environment variables override their settings keys. Settings keys are stored in the database. Works with Community and Enterprise using base_setup and web.</p></div></section><section class="row mb-4 p-4 bg-light shadow" style="border-radius:20px;"><div class="col-12 text-center"><div style="width:fit-content; margin:0 auto 10px; padding:3px 12px; color:#875a7b; border:2px solid #875a7b; border-radius:20px; font-size:12px; font-weight:700;">Scope</div><h2 class="font-weight-bold mb-3" style="font-size:28px; color:#0E2D59;">Know what the results mean</h2><p style="font-size:16px; line-height:1.8; color:#555; margin:0 auto; max-width:900px;">These are bounded static heuristics, not a vulnerability guarantee, runtime audit, CVE monitor or patch installer. Missing rules and public methods may be intentional; SQL parameterization does not enforce ORM permissions. Checks examine files in the selected addon directories and can miss aliases, dynamic code and access declarations in other addons. JavaScript is outside this scanner’s scope. Skipped symlinks, unreadable files and parse errors are listed as incomplete coverage. Human review and official Odoo updates remain necessary. AI content may be inaccurate and is never executed automatically.</p></div></section></div>

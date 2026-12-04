@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_audit_scan,Security Audit scan,sm.security.audit.scan,base.group_system,crud,
+access_audit_issue,Security Audit issue,sm.security.audit.issue,base.group_system,crud,
+access_audit_check,Security Audit check,sm.security.audit.check,base.group_system,crud,
+access_audit_ai_wizard,Security Audit ai.wizard,sm.security.audit.ai.wizard,base.group_system,crud,

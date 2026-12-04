@@ -1,0 +1,17 @@
+{
+    'name': 'Security Audit AI',
+    'version': '20.0.1.0.0',
+    'summary': 'Review custom addon security risks with offline checks and optional Gemini advice',
+    'description': 'Scan installed custom addons without executing their source.\nReview Python, XML, SQL and access-control risks with file and line references.\nConfigure checks and review states, export PDF or CSV and optionally request Gemini recommendations.\nStatic checks require human review and do not replace security patches or a penetration test.',
+    'author': 'Inkraf Sistem Indonesia',
+    'website': 'https://inkraf.com/',
+    'category': 'Extra Tools',
+    'license': 'OPL-1',
+    'depends': ['base_setup', 'web'],
+    'data': ['security/ir.access.csv', 'data/audit_checks.xml', 'views/audit_views.xml', 'views/settings_views.xml', 'report/audit_report.xml'],
+    'images': ['static/description/banner.gif', 'static/description/icon.png'],
+    'price': 88.0,
+    'currency': 'USD',
+    'application': True,
+    'installable': True,
+}
